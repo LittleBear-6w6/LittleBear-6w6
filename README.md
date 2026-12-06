@@ -81,7 +81,7 @@ github-profile-3d-contrib
 
 ### 📈Github Activity Graph📈
 
-[![Ashutosh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=LittleBear-6w6&theme=vue)](https://github.com/ashutosh00710/github-readme-activity-graph)
+[![Ashutosh's github activity graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=LittleBear-6w6&theme=vue)](https://github.com/ashutosh00710/github-readme-activity-graph)
 
 ### 📈Github Chart📈
 [![github-chart](https://github-chart.vercel.app/api?user=LittleBear-6w6)](https://github.com/LittleBear-6w6/github-chart)
